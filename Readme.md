@@ -41,8 +41,8 @@ python main.py
 <p align="center">
   <img src="print_projeto.png" width="700">
 </p>
-![Funcionamento do Progeto](print_projeto.png)
+
 
 ## 👨‍💻 Autor
 
-Seu Nome
+Rafael Gomes Garcia 
